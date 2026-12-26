@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+dist/
+*.tsbuildinfo
+
+/backend/backend
+/backend/main
+/backend/bin/
+
+*.log
+.DS_Store
